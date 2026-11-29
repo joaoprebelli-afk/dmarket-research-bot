@@ -1,0 +1,3 @@
+httpx==0.28.1
+pynacl==1.6.2
+pytest==9.2.0
